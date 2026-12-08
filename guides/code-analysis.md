@@ -41,7 +41,7 @@ The [SonarLint](https://www.sonarlint.org) extension for IDEs will detect qualit
 
 Use "Connected mode" to hook directly into our project rules.
 
-### Rule customization
+### Rule suppression
 
 Sonar may report false positives.  These should be suppressed in the source code.
 The code review should include whether the suppression is correct.
@@ -88,6 +88,35 @@ Don't use `// NOSONAR` and don't use `@SuppressWarnings("all")`, they suppress a
 Sonar continuously adds new rules, including security rules, that should trigger warnings.
 
 Regarding "Quality Profile" see issue [FOLIO-864](https://issues.folio.org/browse/FOLIO-864)
+
+### Rule customization
+
+The `FOLIO Java Way` Sonar profile is based on the `Sonar way comprehensive` profile, see
+[FOLIO Quality profiles](https://sonarcloud.io/organizations/folio-org/quality_profiles?view=advanced&language=java).
+
+* The rule '[Loops should not contain more than a single "break" or "continue" statement](https://sonarcloud.io/organizations/folio-org/rules?open=java%3AS135)'
+  is disabled because it causes too many false positives, most notably in [guard clauses](https://wiki.c2.com/?GuardClause).
+  See stackoverflow discussions
+  [How to satisfy SonarLint java:S135 rule and keep code clean?](https://stackoverflow.com/questions/77755115/how-to-satisfy-sonarlint-javas135-rule-and-keep-code-clean),
+  [Is it bad practice to use break to exit a loop?](https://stackoverflow.com/questions/18188123/is-it-bad-practice-to-use-break-to-exit-a-loop-in-java),
+  [Should a function have only one return statement?](https://stackoverflow.com/questions/36707/should-a-function-have-only-one-return-statement)
+* The rule '[String literals should not be duplicated](https://sonarcloud.io/organizations/folio-org/rules?open=java%3AS1192)' is disabled because
+  it causes too many false positives: Moving string literals into the constants section at the top of the class often reduces readability.
+* The rule '[Members of Spring components should be injected](https://sonarcloud.io/organizations/folio-org/rules?&open=java%3AS3749)'
+  has been added to reduce boilerplate code.
+* The rule '[Regex patterns should not be created needlessly](https://sonarcloud.io/organizations/folio-org/rules?open=java%3AS4248)'
+  has been added to avoid the complexity and overhead of regular expressions.
+* The rule '[Track uses of "NOSONAR" comments](https://sonarcloud.io/organizations/folio-org/rules?open=java%3ANoSonar)'
+  has been added to find and remove all `// NOSONAR` suppressions.
+* For the rule '[Cognitive Complexity of methods should not be too high](https://sonarcloud.io/organizations/folio-org/rules?open=java%3AS3776)'
+  the threshold has been increased from the default 15 to 30 because there were too many false positives; code reviews usually catch complex
+  code that can be simplified.
+* For the rule '[Tests should include assertions](https://sonarcloud.io/organizations/folio-org/rules?open=java%3AS2699)'
+  `customAssertionMethods` for Vert.x have been added to avoid false positives.
+
+More rule customizations can be applied to the FOLIO profiles if the defaults inherited from the default `Sonar way comprehensive` profile
+don't fit for FOLIO, for example if a rule causes more false positives than true positives. Please post your rule customization proposal to
+the `#folio-development` Slack channel so that it can be discussed and added if agreed upon.
 
 ## Go linting
 
