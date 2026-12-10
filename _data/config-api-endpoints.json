@@ -1100,6 +1100,7 @@
   {
     "apiDescription": "ramls/anonymize-storage-request.raml",
     "apiType": "raml",
+    "interface": "anonymize-storage-requests 1.0",
     "methods": "post:anonymize_storage_requests_post",
     "name": "mod-circulation-storage",
     "path": "/anonymize-storage-requests"
