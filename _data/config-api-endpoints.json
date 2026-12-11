@@ -13028,7 +13028,7 @@
   {
     "apiDescription": "src/main/resources/swagger.api/reading_room.yaml",
     "apiType": "oas",
-    "interface": "reading-room 1.0",
+    "interface": "reading-room 1.1",
     "methods": "get:operation/getReadingRoomsByCqlQuery post:operation/createReadingRoom",
     "name": "mod-reading-room",
     "path": "/reading-room"
@@ -13044,7 +13044,7 @@
   {
     "apiDescription": "src/main/resources/swagger.api/reading_room.yaml",
     "apiType": "oas",
-    "interface": "reading-room 1.0",
+    "interface": "reading-room 1.1",
     "methods": "get:operation/getAccessLogsByCqlQuery",
     "name": "mod-reading-room",
     "path": "/reading-room/access-log"
@@ -13052,7 +13052,7 @@
   {
     "apiDescription": "src/main/resources/swagger.api/reading_room.yaml",
     "apiType": "oas",
-    "interface": "reading-room 1.0",
+    "interface": "reading-room 1.1",
     "methods": "delete:operation/deleteReadingRoomById put:operation/updateReadingRoomById",
     "name": "mod-reading-room",
     "path": "/reading-room/{readingRoomId}"
@@ -13060,7 +13060,7 @@
   {
     "apiDescription": "src/main/resources/swagger.api/reading_room.yaml",
     "apiType": "oas",
-    "interface": "reading-room 1.0",
+    "interface": "reading-room 1.1",
     "methods": "post:operation/createAccessLog",
     "name": "mod-reading-room",
     "path": "/reading-room/{readingRoomId}/access-log"
