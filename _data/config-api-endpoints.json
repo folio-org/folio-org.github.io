@@ -2643,6 +2643,14 @@
   {
     "apiDescription": "ramls/circulation.raml",
     "apiType": "raml",
+    "interface": "_timer 1.0",
+    "methods": "post:circulation_automatic_bulk_renewal_post",
+    "name": "mod-circulation",
+    "path": "/circulation/automatic-bulk-renewal"
+  },
+  {
+    "apiDescription": "ramls/circulation.raml",
+    "apiType": "raml",
     "interface": "circulation 14.10",
     "methods": "post:circulation_bulk_renew_open_loans_post",
     "name": "mod-circulation",
