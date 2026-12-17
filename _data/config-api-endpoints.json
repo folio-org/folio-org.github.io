@@ -1268,7 +1268,7 @@
   {
     "apiDescription": "ramls/circulation-logs.raml",
     "apiType": "raml",
-    "interface": "circulation-logs 1.3",
+    "interface": "circulation-logs 1.4",
     "methods": "get:audit_data_circulation_logs_get",
     "name": "mod-audit",
     "path": "/audit-data/circulation/logs"
