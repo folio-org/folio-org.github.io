@@ -96,7 +96,7 @@
 {"id": "folio_plugin-find-po-line-7.0.1099000000000187", "optional": [], "provides": [], "requires": ["acquisition-methods 1.1", "acquisitions-units 1.1", "configuration.prefixes 1.2", "configuration.reasons-for-closure 1.0", "configuration.suffixes 1.2", "contributor-name-types 1.2", "finance.expense-classes 2.0 3.0", "finance.funds 1.4 2.0 3.0", "identifier-types 1.2", "inventory 10.0 11.0 12.0 13.0 14.0", "location-units 2.0", "locations 3.0", "material-types 2.2", "order-lines 2.0 3.0 4.0", "organizations.organizations 1.0", "tags 1.0"]}
 {"id": "folio_plugin-find-user-8.2.1099000000000180", "optional": [], "provides": [], "requires": []}
 {"id": "folio_plugin-find-vendor-1.3.200031", "optional": [], "provides": [], "requires": []}
-{"id": "folio_plugin-query-builder-3.0.2099000000001753", "optional": [], "provides": [], "requires": ["fqm-query 2.0", "locale 1.0", "settings 1.0"]}
+{"id": "folio_plugin-query-builder-3.0.2099000000001763", "optional": [], "provides": [], "requires": ["fqm-query 2.0", "locale 1.0", "settings 1.0"]}
 {"id": "folio_plugin-resource-registry-1.0.10009", "optional": [], "provides": [], "requires": []}
 {"id": "folio_plugin-select-application-3.1.1099000000000187", "optional": [], "provides": [], "requires": []}
 {"id": "folio_quick-marc-11.1.1099000000000638", "optional": ["authority-source-files 2.0", "instance-authority-linking-rules 1.1", "instance-authority-links 2.1", "search-authorities 1.0"], "provides": [], "requires": ["marc-records-editor 6.0 7.0", "marc-specifications 1.0"]}
@@ -115,7 +115,7 @@
 {"id": "folio_stripes-authorization-components-2.2.1099000000000746", "optional": [], "provides": [], "requires": []}
 {"id": "folio_stripes-components-12.2.109900000000337", "optional": [], "provides": [], "requires": []}
 {"id": "folio_stripes-connect-9.2.1090000005", "optional": [], "provides": [], "requires": []}
-{"id": "folio_stripes-core-11.2.1099000000002139", "optional": ["consortia 1.0", "locale 1.0", "login-saml 2.0", "roles 1.1", "users-keycloak 1.0"], "provides": [], "requires": ["authtoken 1.0 2.0", "configuration 2.0", "settings 1.0", "users-bl 5.0 6.0"]}
+{"id": "folio_stripes-core-11.2.1099000000002156", "optional": ["consortia 1.0", "locale 1.0", "login-saml 2.0", "roles 1.1", "users-keycloak 1.0"], "provides": [], "requires": ["authtoken 1.0 2.0", "configuration 2.0", "settings 1.0", "users-bl 5.0 6.0"]}
 {"id": "folio_stripes-data-transfer-components-7.1.1099000000000161", "optional": [], "provides": [], "requires": []}
 {"id": "folio_stripes-erm-components-9.2.10990000000077", "optional": [], "provides": [], "requires": []}
 {"id": "folio_stripes-final-form-8.1.1090000009", "optional": [], "provides": [], "requires": []}
