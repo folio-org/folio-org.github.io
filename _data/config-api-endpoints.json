@@ -4648,7 +4648,7 @@
     "apiDescription": "ramls/uc.raml",
     "apiType": "raml",
     "interface": "eholdings 5.0",
-    "methods": "get:eholdings_kb_credentials__id__uc_get patch:eholdings_kb_credentials__id__uc_patch post:eholdings_kb_credentials__id__uc_post",
+    "methods": "delete:eholdings_kb_credentials__id__uc_delete get:eholdings_kb_credentials__id__uc_get patch:eholdings_kb_credentials__id__uc_patch post:eholdings_kb_credentials__id__uc_post",
     "name": "mod-kb-ebsco-java",
     "path": "/eholdings/kb-credentials/{id}/uc"
   },
@@ -4656,9 +4656,9 @@
     "apiDescription": "ramls/uc.raml",
     "apiType": "raml",
     "interface": "eholdings 5.0",
-    "methods": "get:eholdings_kb_credentials__id__uc_key_get",
+    "methods": "get:eholdings_kb_credentials__id__uc_status_get",
     "name": "mod-kb-ebsco-java",
-    "path": "/eholdings/kb-credentials/{id}/uc/key"
+    "path": "/eholdings/kb-credentials/{id}/uc/status"
   },
   {
     "apiDescription": "ramls/assigned-users.raml",
@@ -4931,6 +4931,14 @@
     "methods": "get:eholdings_uc_credentials_clientsecret_get",
     "name": "mod-kb-ebsco-java",
     "path": "/eholdings/uc-credentials/clientSecret"
+  },
+  {
+    "apiDescription": "ramls/uc.raml",
+    "apiType": "raml",
+    "interface": "eholdings 5.0",
+    "methods": "get:eholdings_uc_status_get",
+    "name": "mod-kb-ebsco-java",
+    "path": "/eholdings/uc/status"
   },
   {
     "apiDescription": "ramls/kb-credentials.raml",
