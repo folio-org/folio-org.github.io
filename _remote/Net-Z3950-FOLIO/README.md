@@ -53,6 +53,8 @@ To install this module type the following:
     make test
     make install
 
+The prerequisite XML::LibXSLT needs the libxml2 and libxslt C libraries. On Debian and Ubuntu, `apt install libxml-libxslt-perl` provides the module and the libraries together; to build it from CPAN instead, install `libxslt1-dev` and `zlib1g-dev` first.
+
 On some platforms (e.g. my MacBook running MacOS 10.13.6 with YAZ and libxml2 installed from Homebrew 1.8.4), installing the prerequisite SimpleServer with `cpan install Net::Z3950::SimpleServer` fails. I fixed it using:
 
     C_INCLUDE_PATH=/usr/local/Cellar/libxml2/2.9.4_3/include/libxml2 cpan install Net::Z3950::SimpleServer
