@@ -150,8 +150,6 @@ def store_config(output_json):
                     methods_fixed.append(method_fixed)
                 ep["methods"] = " ".join(methods_fixed)
             ep["name"] = config["name"]
-            if "mod-settings" in ep["name"]:
-                ep["dummy"] = "test"
             ep["path"] = endpoint["path"]
             try:
                 ep["interface"] = endpoint["interface"]
