@@ -1772,7 +1772,6 @@
   {
     "apiDescription": "src/main/resources/openapi/settings.yaml",
     "apiType": "oas",
-    "dummy": "test",
     "interface": "base-url 1.0",
     "methods": "get:operation/getBaseUrl put:operation/setBaseUrl",
     "name": "mod-settings",
@@ -10523,7 +10522,6 @@
   {
     "apiDescription": "src/main/resources/openapi/settings.yaml",
     "apiType": "oas",
-    "dummy": "test",
     "interface": "locale 1.0",
     "methods": "get:operation/getLocale put:operation/setLocale",
     "name": "mod-settings",
@@ -14403,7 +14401,6 @@
   {
     "apiDescription": "src/main/resources/openapi/settings.yaml",
     "apiType": "oas",
-    "dummy": "test",
     "interface": "settings 1.2",
     "methods": "get:operation/getSettings post:operation/postSetting",
     "name": "mod-settings",
@@ -14412,7 +14409,6 @@
   {
     "apiDescription": "src/main/resources/openapi/settings.yaml",
     "apiType": "oas",
-    "dummy": "test",
     "interface": "settings 1.2",
     "methods": "delete:operation/deleteSetting get:operation/getSetting put:operation/putSetting",
     "name": "mod-settings",
@@ -14421,7 +14417,6 @@
   {
     "apiDescription": "src/main/resources/openapi/settings.yaml",
     "apiType": "oas",
-    "dummy": "test",
     "interface": "settings 1.2",
     "methods": "put:operation/uploadSettings",
     "name": "mod-settings",
@@ -14922,7 +14917,6 @@
   {
     "apiDescription": "src/main/resources/openapi/settings.yaml",
     "apiType": "oas",
-    "dummy": "test",
     "interface": "tenant-addresses 1.0",
     "methods": "get:operation/getTenantAddresses post:operation/createTenantAddress",
     "name": "mod-settings",
@@ -14931,7 +14925,6 @@
   {
     "apiDescription": "src/main/resources/openapi/settings.yaml",
     "apiType": "oas",
-    "dummy": "test",
     "interface": "tenant-addresses 1.0",
     "methods": "delete:operation/deleteTenantAddress get:operation/getTenantAddress put:operation/updateTenantAddress",
     "name": "mod-settings",
