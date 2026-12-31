@@ -14,11 +14,11 @@ jobs:
   job_1:
     name: Extract and upload
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
     - name: Checkout
       uses: actions/checkout@v7
+      with:
+        token: ${{ secrets.PAT_PUSH }}
 
     - name: Setup python
       uses: actions/setup-python@v7
